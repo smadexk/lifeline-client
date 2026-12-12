@@ -1,10 +1,10 @@
 <div align="center">
-  <img width="128" height="128" alt="Глитч-граффити «new» (1)" src="https://github.com/user-attachments/assets/abceebbd-f6e8-413b-bd6b-7136cf2d3aa1" />
+  <img width="1284" height="128" alt="lifeline_icon_1024" src="https://github.com/user-attachments/assets/4008b359-893e-4bdf-9c0a-c1de22f36d23" />
 </div>
 
 <div align="center">
 
-### new обход
+### Lifeline
 
 Обход блокировок YouTube и Discord и ускорение Telegram в одной программе для Windows.
 
@@ -20,7 +20,7 @@
 ## Как установить
 
 1. Откройте [последний релиз](https://github.com/smadexk/new-obhod-releases/releases/latest).
-2. Скачайте файл `new_obhod.exe`.
+2. Скачайте файл `lifeline.exe`.
 3. Запустите его. Программа попросит права администратора: это нужно для Zapret.
 4. Windows может показать предупреждение SmartScreen. Нажмите «Подробнее» → «Выполнить в любом случае».
 
