@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="1284" height="128" alt="lifeline_icon_1024" src="https://github.com/user-attachments/assets/4008b359-893e-4bdf-9c0a-c1de22f36d23" />
+  <img width="128" height="128" alt="lifeline_icon_1024" src="https://github.com/user-attachments/assets/4008b359-893e-4bdf-9c0a-c1de22f36d23" />
 </div>
 
 <div align="center">
