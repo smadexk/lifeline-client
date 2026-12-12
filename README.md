@@ -4,7 +4,7 @@
 
 <div align="center">
 
-### Lifeline
+### lifeline
 
 Обход блокировок YouTube и Discord и ускорение Telegram в одной программе для Windows.
 
